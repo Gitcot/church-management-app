@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Application de gestion d’église
 
 ## Description
@@ -20,3 +21,7 @@ Créer une solution simple et efficace pour aider les organisations à mieux gé
 
 ## Auteur
 Olivier
+=======
+# church-management-app
+application de gestion des cultes
+>>>>>>> fcb6293833bb277b940763fbc3978b91546a4aab
